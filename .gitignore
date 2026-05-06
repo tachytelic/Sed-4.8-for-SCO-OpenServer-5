@@ -1,0 +1,8 @@
+work/
+sed-4.8/
+sed-4.8.tar.gz
+install/
+prebuilt/*.tar.gz
+*.swp
+*~
+.DS_Store
