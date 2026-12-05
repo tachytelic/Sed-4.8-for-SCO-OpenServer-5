@@ -32,7 +32,7 @@ on SCO. This is the obvious gap-filler next to grep/findutils/gawk.
 
 ```sh
 # On the SCO box:
-curl -LO https://github.com/tachytelic/Sed-4.8-for-SCO-OpenServer-5/releases/download/v1.0.0/sed-4.8-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/tachytelic/Sed-4.8-for-SCO-OpenServer-5/releases/download/v1.0.0/sed-4.8-sco.tar.gz
 gtar xzf sed-4.8-sco.tar.gz
 mv install /usr/local/sed-4.8
 export PATH=/usr/local/sed-4.8/bin:$PATH
